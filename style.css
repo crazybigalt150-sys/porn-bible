@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: #0a0a0a;
+    color: #e8d5b7;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px double #c9a227;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #c9a227;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(201, 162, 39, 0.4);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: #d4af37;
+    font-style: italic;
+}
+
+.tagline {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #b8860b;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    padding: 15px;
+    background: #141414;
+    border: 1px solid #333;
+}
+
+nav a {
+    color: #c9a227;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 12px;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+nav a:hover {
+    border-color: #c9a227;
+    background: #1a1a1a;
+}
+
+section {
+    margin-bottom: 50px;
+    padding: 25px;
+    background: #111;
+    border-left: 4px solid #c9a227;
+}
+
+h2 {
+    color: #d4af37;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #c9a227;
+    margin: 20px 0 10px;
+}
+
+ol {
+    padding-left: 25px;
+}
+
+ol li {
+    margin-bottom: 18px;
+    padding-left: 10px;
+}
+
+ol li strong {
+    color: #e8d5b7;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.prayer, .psalm, article {
+    background: #0d0d0d;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #2a2a2a;
+}
+
+.prayer p, .psalm p {
+    font-style: italic;
+}
+
+blockquote {
+    border-left: 3px solid #c9a227;
+    padding-left: 20px;
+    margin: 20px 0;
+    font-style: italic;
+    color: #d4af37;
+}
+
+.amen {
+    text-align: center;
+    font-weight: bold;
+    color: #c9a227;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+.closing {
+    text-align: center;
+    border-left: none;
+    border: 2px solid #c9a227;
+}
+
+.closing .big {
+    font-size: 1.8rem;
+    color: #ff4444;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 3px double #c9a227;
+    margin-top: 40px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
