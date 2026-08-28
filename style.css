@@ -6,165 +6,221 @@
 
 body {
     font-family: 'Georgia', 'Times New Roman', serif;
-    background: #0a0a0a;
+    background: #070707;
     color: #e8d5b7;
-    line-height: 1.7;
-    max-width: 900px;
+    line-height: 1.75;
+    max-width: 920px;
     margin: 0 auto;
     padding: 20px;
+    background-image: radial-gradient(ellipse at top, #111 0%, #070707 70%);
 }
 
 header {
     text-align: center;
-    padding: 40px 20px;
+    padding: 50px 20px 40px;
     border-bottom: 3px double #c9a227;
     margin-bottom: 30px;
+    position: relative;
 }
 
 h1 {
-    font-size: 2.8rem;
+    font-size: 2.9rem;
     color: #c9a227;
-    letter-spacing: 3px;
-    text-shadow: 0 0 20px rgba(201, 162, 39, 0.4);
-    margin-bottom: 10px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 25px rgba(201, 162, 39, 0.5), 0 0 50px rgba(201, 162, 39, 0.2);
+    margin-bottom: 12px;
 }
 
 .subtitle {
-    font-size: 1.3rem;
+    font-size: 1.35rem;
     color: #d4af37;
     font-style: italic;
+    margin-bottom: 18px;
 }
 
 .tagline {
-    margin-top: 15px;
-    font-size: 1.1rem;
+    margin-top: 10px;
+    font-size: 1.15rem;
     color: #b8860b;
+    line-height: 1.6;
+}
+
+.goddess-seal {
+    margin-top: 22px;
+    font-size: 0.95rem;
+    color: #a67c00;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 15px;
-    margin-bottom: 40px;
-    padding: 15px;
-    background: #141414;
-    border: 1px solid #333;
+    gap: 10px 14px;
+    margin-bottom: 45px;
+    padding: 18px 12px;
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+    border-radius: 4px;
 }
 
 nav a {
     color: #c9a227;
     text-decoration: none;
     font-weight: bold;
-    padding: 5px 12px;
+    font-size: 0.95rem;
+    padding: 6px 14px;
     border: 1px solid transparent;
-    transition: all 0.2s;
+    transition: all 0.2s ease;
+    border-radius: 3px;
 }
 
 nav a:hover {
     border-color: #c9a227;
     background: #1a1a1a;
+    box-shadow: 0 0 12px rgba(201, 162, 39, 0.25);
 }
 
 section {
-    margin-bottom: 50px;
-    padding: 25px;
-    background: #111;
-    border-left: 4px solid #c9a227;
+    margin-bottom: 55px;
+    padding: 28px 26px;
+    background: #0d0d0d;
+    border-left: 5px solid #c9a227;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
 }
 
 h2 {
     color: #d4af37;
-    font-size: 1.8rem;
-    margin-bottom: 20px;
+    font-size: 1.85rem;
+    margin-bottom: 22px;
     border-bottom: 1px solid #333;
-    padding-bottom: 10px;
+    padding-bottom: 12px;
+    letter-spacing: 1px;
 }
 
 h3 {
     color: #c9a227;
-    margin: 20px 0 10px;
+    margin: 22px 0 12px;
+    font-size: 1.25rem;
 }
 
 ol {
-    padding-left: 25px;
+    padding-left: 28px;
 }
 
 ol li {
-    margin-bottom: 18px;
-    padding-left: 10px;
+    margin-bottom: 20px;
+    padding-left: 12px;
 }
 
 ol li strong {
-    color: #e8d5b7;
+    color: #f0e0c0;
     display: block;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
+    font-size: 1.05rem;
 }
 
-.prayer, .psalm, article {
-    background: #0d0d0d;
-    padding: 20px;
-    margin: 20px 0;
-    border: 1px solid #2a2a2a;
+.prayer, .psalm, article, .law, .rite {
+    background: #0a0a0a;
+    padding: 22px 24px;
+    margin: 22px 0;
+    border: 1px solid #252525;
+    border-radius: 3px;
 }
 
 .prayer p, .psalm p {
     font-style: italic;
+    line-height: 1.85;
 }
 
 blockquote {
-    border-left: 3px solid #c9a227;
-    padding-left: 20px;
-    margin: 20px 0;
+    border-left: 4px solid #c9a227;
+    padding-left: 22px;
+    margin: 22px 0;
     font-style: italic;
     color: #d4af37;
+    background: rgba(201, 162, 39, 0.05);
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 .amen {
     text-align: center;
     font-weight: bold;
     color: #c9a227;
-    margin-top: 20px;
-    font-size: 1.2rem;
+    margin-top: 24px;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
 }
 
 .closing {
     text-align: center;
     border-left: none;
     border: 2px solid #c9a227;
+    background: #0a0a0a;
+    box-shadow: 0 0 30px rgba(201, 162, 39, 0.15);
 }
 
 .closing .big {
-    font-size: 1.8rem;
+    font-size: 1.9rem;
     color: #ff4444;
-    margin: 20px 0;
+    margin: 24px 0;
     font-weight: bold;
+    text-shadow: 0 0 15px rgba(255, 68, 68, 0.4);
+    letter-spacing: 1px;
 }
 
 footer {
     text-align: center;
-    padding: 30px;
+    padding: 40px 20px;
     border-top: 3px double #c9a227;
-    margin-top: 40px;
-    color: #888;
+    margin-top: 50px;
+    color: #777;
     font-size: 0.9rem;
+    line-height: 1.8;
 }
 
 ul {
-    padding-left: 25px;
-    margin: 15px 0;
+    padding-left: 28px;
+    margin: 16px 0;
 }
 
 ul li {
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
-@media (max-width: 600px) {
+.proverbs {
+    list-style: none;
+    padding-left: 0;
+}
+
+.proverbs li {
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    background: #0a0a0a;
+    border-left: 3px solid #a67c00;
+    font-style: italic;
+}
+
+.law h3, .rite h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 650px) {
     h1 {
-        font-size: 1.8rem;
+        font-size: 1.9rem;
+        letter-spacing: 2px;
     }
     nav {
         flex-direction: column;
         align-items: center;
+        gap: 8px;
+    }
+    section {
+        padding: 20px 16px;
+    }
+    .closing .big {
+        font-size: 1.5rem;
     }
 }
